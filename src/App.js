@@ -5,7 +5,7 @@ function App() {
 
   return (
     <div style={{ textAlign: "center", marginTop: "100px" }}>
-      <h1>Simple Counter App</h1>
+      <h1>COUNTER APP</h1>
       <h2>{count}</h2>
       <button onClick={() => setCount(count + 1)} style={{ marginRight: "10px" }}>
         Increase
